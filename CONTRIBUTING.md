@@ -1,5 +1,7 @@
 # Contributing to Image Binder
 
+> **Archived Project Notice:** **Image Binder** is archived as part of project history and is no longer accepting issues or pull requests. You are welcome to fork the repository under the [MIT License](LICENSE.txt) for your own use.
+
 Thank you for your interest in contributing to **Image Binder**! We value contributions from the community, whether they are bug reports, feature requests, code improvements, or documentation enhancements. This guide outlines how you can get involved and help improve the project.
 
 ## Table of Contents
